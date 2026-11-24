@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "chachawasthe",
+    "username": "ERROR",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Nova.aternos.me",
-    "port": 16144,
+    "ip": "NovaMCSS2.aternos.me",
+    "port": 23550,
     "version": "1.21.1"
   },
   "position": {
